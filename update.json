@@ -1,7 +1,7 @@
 {
-    "version": 38,
-    "allowedAppVersions": ["1.3.6"],
+    "version": 39,
+    "allowedAppVersions": ["2.0.1"],
     "androidAllowedAppVersions": [],
     "downloadAndroidUrl": "",
-    "downloadIosUrl": "https://fiszy.github.io/ota_updates/main.jsbundle.zip?alt=media"
+    "downloadIosUrl": "https://fiszy.github.io/ota_updates/main-v39.jsbundle.zip?alt=media"
   }
