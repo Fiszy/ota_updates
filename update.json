@@ -1,7 +1,7 @@
 {
     "version": 42,
     "allowedAppVersions": ["2.0.2"],
-    "androidAllowedAppVersions": ["2.0.1"],
-    "downloadAndroidUrl": "https://fiszy.github.io/ota_updates/index.android.bundle-v41.zip?alt=media",
+    "androidAllowedAppVersions": ["2.0.2"],
+    "downloadAndroidUrl": "https://fiszy.github.io/ota_updates/index.android.bundle-v42.zip?alt=media",
     "downloadIosUrl": "https://fiszy.github.io/ota_updates/main-v42.jsbundle.zip?alt=media"
   }
